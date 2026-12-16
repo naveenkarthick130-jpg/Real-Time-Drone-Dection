@@ -1,0 +1,4 @@
+# Minimal dependencies for the Simple Drone Detection System
+numpy>=1.26.0
+opencv-python>=4.9.0
+tensorflow>=2.16.0
